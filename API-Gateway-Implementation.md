@@ -10,3 +10,5 @@ URLS:
 http://localhost:8082/catalog/wish?name=S --> http://localhost:9090/catalog-service/catalog/wish?name=KS
 
 http://localhost:8081/cart/wish?name=KSwamy --> http://localhost:9090/cart-service/cart/wish?name=KSwamy
+
+http://localhost:8081/cart/wish?name=KSwamy --> http://localhost:9090/cart-service/cart/wish?name=KSwamy
