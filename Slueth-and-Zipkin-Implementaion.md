@@ -1,12 +1,16 @@
-Distributed tracing in the micro services eco system.
+Distributed tracing in the micro services ecosystem.
 > Dependencies
-* spring-cloud-starter-gateway
-* spring-cloud-starter-netflix-eureka-client
-* Register with Eureka Server
+                 <dependency>
+			<groupId>org.springframework.cloud</groupId>
+			<artifactId>spring-cloud-starter-sleuth</artifactId>
+		</dependency>
 
-How it works: API Gateway will fetch all the registered services from eureka server.
+		<!-- https://mvnrepository.com/artifact/io.zipkin.java/zipkin-server -->
+		<dependency>
+			<groupId>io.zipkin.java</groupId>
+			<artifactId>zipkin-server</artifactId>
+			<version>2.9.0 </version>
+		</dependency>
 
-URLS:
-http://localhost:8082/catalog/wish?name=S --> http://localhost:9090/catalog-service/catalog/wish?name=KS
 
-http://localhost:8081/cart/wish?name=KSwamy --> http://localhost:9090/cart-service/cart/wish?name=KSwamy
+***
