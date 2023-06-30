@@ -8,12 +8,9 @@
 public class ResourceNotFoundException extends EntityNotFoundException {
 
 	public ResourceNotFoundException(String message) {
-
 		super(message);
-
 	}
 }
-
 
 ## Approach#2: Handling specific one custom exception .
 Write an Exception Handling method and Annotated with @ExceptionHandler(<Custom>Exception.class) in Controller class
@@ -32,4 +29,4 @@ Example:
 		ResponseEntity<ErrorDetails> re= new ResponseEntity<ErrorDetails>(details, HttpStatus.NOT_FOUND);
 		return re;
 
-## Approach#3: Handling all specific exceptions and global expectations in at single place.
+## Approach#3: Handling all specific exceptions and global expectations in a single place.
