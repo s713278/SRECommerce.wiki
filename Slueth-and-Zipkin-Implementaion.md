@@ -1,5 +1,6 @@
-Distributed tracing in the micro services ecosystem.
-> Dependencies
+Slueth: Will be useful for Distributed tracing.
+ZipKin: To visualize trace information through UI
+> Dependencies.
                  <dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-sleuth</artifactId>
